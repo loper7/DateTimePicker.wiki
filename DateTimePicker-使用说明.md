@@ -1,4 +1,3 @@
-# DateTimePicker 使用
 ##### xml中
 ``` xml
         <com.loper7.date_time_picker.DateTimePicker
