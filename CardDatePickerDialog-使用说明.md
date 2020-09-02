@@ -1,4 +1,3 @@
-# CardDatePickerDialog 使用
 ##### 最简单的使用方式
 ``` kotlin
      CardDatePickerDialog.builder(this)
