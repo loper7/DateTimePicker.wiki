@@ -2,11 +2,9 @@
 ``` kotlin
      CardDatePickerDialog.builder(this)
                 .setTitle("SET MAX DATE")
-                .setOnChoose(listener = object :CardDatePickerDialog.OnChooseListener{
-                    override fun onChoose(millisecond: Long) {
-                     
-                    }
-                }).build().show()
+                .setOnChoose {millisecond->
+                  
+                }.build().show()
 ```
 ##### 所有可配置属性
 ``` kotlin
@@ -22,16 +20,9 @@
                 .showDateLabel(true)
                 .showFocusDateInfo(true)
                 .setLabelText("年","月","日","时","分")
-                .setOnChoose("选择",object :CardDatePickerDialog.OnChooseListener{
-                    override fun onChoose(millisecond: Long) {
-                     
-                    }
-                })
-                .setOnCancel("关闭",object :CardDatePickerDialog.OnCancelListener{
-                    override fun onCancel() {
-
-                    }
-                }).build().show()
+                .setOnChoose("选择"){millisecond->}
+                .setOnCancel("关闭") {}
+                .build().show()
 ```
 ##### 可配置属性说明
 * 设置标题
@@ -94,30 +85,18 @@ fun setLabelText(year:String=yearLabel,month:String=monthLabel,day:String=dayLab
 /**
 *示例
 *setOnChoose("确定")
-*setOnChoose(listener = object :CardDatePickerDialog.OnChooseListener{
-                    override fun onChoose(millisecond: Long) {
-                    }
-                })
-*setOnChoose("确定",object :CardDatePickerDialog.OnChooseListener{
-                    override fun onChoose(millisecond: Long) {
-                    }
-                })
+*setOnChoose{millisecond->}
+*setOnChoose("确定"){millisecond->}
 */
-fun setOnChoose(text: String = "确定", listener: OnChooseListener?=null)
+fun setOnChoose(text: String = "确定", listener: ((Long) -> Unit)? = null)
 ```
 * 绑定取消监听
 ``` kotlin
 /**
 *示例
 *setOnCancel("取消")
-*setOnCancel(listener = object :CardDatePickerDialog.OnCancelListener{
-                  override fun onCancel() {
-                    }
-                })
-*setOnCancel("取消",object :CardDatePickerDialog.OnCancelListener{
-                    override fun onCancel() {
-                    }
-                })
+*setOnCancel{}
+*setOnCancel("取消"){}
 */
-fun setOnCancel(text: String = "取消", listener: OnCancelListener?=null)
+fun setOnCancel(text: String = "取消", listener: (() -> Unit)? = null)
 ```
