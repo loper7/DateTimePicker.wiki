@@ -11,7 +11,7 @@
 ##### 代码中
 * 设置监听
 ``` kotlin
-    dateTimePicker.setOnDateTimeChangedListener { dateTimePicker, millisecond ->  }
+    dateTimePicker.setOnDateTimeChangedListener { millisecond ->  }
 ```
 以上为最简单的使用方式
 ##### 更多设置
