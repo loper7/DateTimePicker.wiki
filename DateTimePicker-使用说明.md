@@ -19,11 +19,11 @@
 >DateTimePicker支持显示 年月日时分 五个选项的任意组合，显示顺序以此为年、月、日、时、分，setDisplayType中可无序设置。
 ``` kotlin
      dateTimePicker.setDisplayType(intArrayOf(
-            DateTimePicker.YEAR,//显示年
-            DateTimePicker.MONTH,//显示月
-            DateTimePicker.DAY,//显示日
-            DateTimePicker.HOUR,//显示时
-            DateTimePicker.MIN))//显示分
+            DateTimeConfig.YEAR,//显示年
+            DateTimeConfig.MONTH,//显示月
+            DateTimeConfig.DAY,//显示日
+            DateTimeConfig.HOUR,//显示时
+            DateTimeConfig.MIN))//显示分
 ```
 * 设置默认选中时间
 ``` kotlin
