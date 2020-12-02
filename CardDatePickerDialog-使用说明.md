@@ -1,10 +1,18 @@
 ##### 最简单的使用方式
 ``` kotlin
+//kotlin
      CardDatePickerDialog.builder(this)
                 .setTitle("SET MAX DATE")
                 .setOnChoose {millisecond->
                   
                 }.build().show()
+//java
+ new CardDatePickerDialog.Builder(this)
+                .setTitle("SET MAX DATE")
+                .setOnChoose("确定", aLong -> {
+                    //aLong  = millisecond
+                    return null;
+                }).build().show();
 ```
 ##### 所有可配置属性
 ``` kotlin
