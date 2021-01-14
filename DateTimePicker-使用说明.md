@@ -19,7 +19,7 @@
 
 ### 更多设置
 * 设置自定义选择器布局（注意：需要在dateTimePicker其他方法之前调用，否则其他方法将会失效）
-> 详见 [自定义你的选择器](> 自定义layout规则见 [自定义你的选择器](https://github.com/loperSeven/DateTimePicker/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BD%A0%E7%9A%84%E9%80%89%E6%8B%A9%E5%99%A8))
+> 详见 [自定义你的选择器](https://github.com/loperSeven/DateTimePicker/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BD%A0%E7%9A%84%E9%80%89%E6%8B%A9%E5%99%A8)
 ``` kotlin
  dateTimePicker.setLayout(R.layout.layout_date_picker_segmentation)//自定义layout resId
 ```
