@@ -1,4 +1,4 @@
-#### xml中
+### xml中
 > app:layout 为自定义布局 可参考 [R.layout.layout_date_picker_segmentation](https://github.com/loperSeven/DateTimePicker/blob/master/app/src/main/res/layout/layout_date_picker_segmentation.xml)
 ``` xml
         <com.loper7.date_time_picker.DateTimePicker
@@ -10,13 +10,13 @@
             app:textSize="16sp"
             app:themeColor="#FF8080" />
 ```
-#### 代码中
+### 代码中
 * 设置监听
 ``` kotlin
     dateTimePicker.setOnDateTimeChangedListener { millisecond ->  }
 ```
-以上为最简单的使用方式
-#### 更多设置
+<br/>
+### 更多设置
 * 设置自定义layout（注意：需要在dateTimePicker其他方法之前调用，否则其他方法将会失效）
 > 自定义布局可参考 [R.layout.layout_date_picker_segmentation](https://github.com/loperSeven/DateTimePicker/blob/master/app/src/main/res/layout/layout_date_picker_segmentation.xml)
 ``` kotlin
