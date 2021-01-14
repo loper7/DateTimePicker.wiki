@@ -1,9 +1,11 @@
 ##### xml中
+> app:layout 为自定义布局 可参考 [R.layout.layout_date_picker_segmentation]
 ``` xml
         <com.loper7.date_time_picker.DateTimePicker
             android:id="@+id/dateTimePicker"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            app:layout="@layout/layout_date_picker_segmentation"
             app:showLabel="true"
             app:textSize="16sp"
             app:themeColor="#FF8080" />
@@ -24,6 +26,11 @@
             DateTimeConfig.DAY,//显示日
             DateTimeConfig.HOUR,//显示时
             DateTimeConfig.MIN))//显示分
+```
+* 设置自定义layout（注意：需要在dateTimePicker其他方法之前调用，否则其他方法将会失效）
+> 自定义布局可参考 [R.layout.layout_date_picker_segmentation](https://github.com/loperSeven/DateTimePicker/blob/master/app/src/main/res/layout/layout_date_picker_segmentation.xml)
+``` kotlin
+ dateTimePicker.setLayout(R.layout.layout_date_picker_segmentation)//自定义layout resId
 ```
 * 设置默认选中时间
 ``` kotlin
