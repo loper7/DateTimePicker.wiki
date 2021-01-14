@@ -15,7 +15,8 @@
 ``` kotlin
     dateTimePicker.setOnDateTimeChangedListener { millisecond ->  }
 ```
-<br/>
+
+
 ### 更多设置
 * 设置自定义layout（注意：需要在dateTimePicker其他方法之前调用，否则其他方法将会失效）
 > 自定义布局可参考 [R.layout.layout_date_picker_segmentation](https://github.com/loperSeven/DateTimePicker/blob/master/app/src/main/res/layout/layout_date_picker_segmentation.xml)
