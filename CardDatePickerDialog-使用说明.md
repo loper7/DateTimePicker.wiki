@@ -1,4 +1,4 @@
-##### 最简单的使用方式
+### 最简单的使用方式
 ``` kotlin
 //kotlin
      CardDatePickerDialog.builder(this)
@@ -14,16 +14,18 @@
                     return null;
                 }).build().show();
 ```
-##### 所有可配置属性
+### 所有可配置属性
 ``` kotlin
   CardDatePickerDialog.builder(context)
                 .setTitle("CARD DATE PICKER DIALOG")
                 .setDisplayType(displayList)
                 .setBackGroundModel(model)
                 .showBackNow(true)
+                .setPickerLayout(layout)
                 .setDefaultTime(defaultDate)
                 .setMaxTime(maxDate)
                 .setMinTime(minDate)
+                .setWrapSelectorWheel(false)
                 .setThemeColor(color)
                 .showDateLabel(true)
                 .showFocusDateInfo(true)
@@ -32,7 +34,7 @@
                 .setOnCancel("关闭") {}
                 .build().show()
 ```
-##### 可配置属性说明
+### 可配置属性说明
 * 设置标题
 ``` kotlin
 fun setTitle(value: String)
@@ -44,6 +46,11 @@ fun showBackNow(b: Boolean)
 * 是否显示选中日期信息
 ``` kotlin
 fun showFocusDateInfo(b: Boolean)
+```
+* 设置自定义选择器layout
+> 自定义layout规则见 [自定义选择器Layout须知]()
+``` kotlin
+fun setPickerLayout(@NotNull layoutResId: Int)
 ```
 * 显示模式
 ``` kotlin
@@ -87,6 +94,16 @@ fun showDateLabel(b: Boolean)
 *setLabelText(month="月",hour="时")
 */
 fun setLabelText(year:String=yearLabel,month:String=monthLabel,day:String=dayLabel,hour:String=hourLabel,min:String=minLabel)
+```
+* 设置是否循环滚动
+``` kotlin
+/**
+*示例(默认为true)
+*setWrapSelectorWheel(false)
+*setWrapSelectorWheel(DateTimeConfig.YEAR,DateTimeConfig.MONTH,wrapSelector = false)
+*setWrapSelectorWheel(arrayListOf(DateTimeConfig.YEAR,DateTimeConfig.MONTH),false)
+*/
+fun setWrapSelectorWheel()
 ```
 * 绑定选择监听
 ``` kotlin
