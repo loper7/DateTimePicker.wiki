@@ -40,7 +40,7 @@ fun setPickerLayout(@NotNull layoutResId: Int)
 ![](https://github.com/loperSeven/DateTimePicker/blob/master/images/mode_1.jpg)
 ![](https://github.com/loperSeven/DateTimePicker/blob/master/images/mode_2.jpg)
 ### 更高的拓展性
-如果以上自定义并不能满足你的需求，你还可以定制你自己的 `DateTimePicker` , 可参照 [DateTimePicker.kt](https://github.com/loperSeven/DateTimePicker/blob/master/date_time_picker/src/main/java/com/loper7/date_time_picker/DateTimePicker.kt) 定义你想要属性以及在代码内编写你的UI逻辑。选择器的各种逻辑约束抽离在 [DateTimeController.kt](https://github.com/loperSeven/DateTimePicker/blob/master/date_time_picker/src/main/java/com/loper7/date_time_picker/common/DateTimeController.kt) ，你的 `DateTimePicker` 只需向 [DateTimeController.kt](https://github.com/loperSeven/DateTimePicker/blob/master/date_time_picker/src/main/java/com/loper7/date_time_picker/common/DateTimeController.kt) 绑定 `NumberPicker` 即可。比如：
+如果以上自定义并不能满足你的需求，你还可以定制你自己的 `DateTimePicker` , 可参照 [DateTimePicker.kt](https://github.com/loperSeven/DateTimePicker/blob/master/date_time_picker/src/main/java/com/loper7/date_time_picker/DateTimePicker.kt) 定义你想要属性以及在代码内编写你的UI逻辑。选择器的各种逻辑约束抽离在 [DateTimeController.kt](https://github.com/loperSeven/DateTimePicker/blob/master/date_time_picker/src/main/java/com/loper7/date_time_picker/common/DateTimeController.kt) ，你的 `DateTimePicker` 只需让 [DateTimeController.kt](https://github.com/loperSeven/DateTimePicker/blob/master/date_time_picker/src/main/java/com/loper7/date_time_picker/common/DateTimeController.kt) 绑定 `NumberPicker` 即可。比如：
 ```kotlin
 DateTimeController().bindPicker(YEAR, mYearSpinner)
             .bindPicker(MONTH, mMonthSpinner)
