@@ -1,5 +1,5 @@
 ##### xml中
-> app:layout 为自定义布局 可参考 [R.layout.layout_date_picker_segmentation]
+> app:layout 为自定义布局 可参考 [R.layout.layout_date_picker_segmentation](https://github.com/loperSeven/DateTimePicker/blob/master/app/src/main/res/layout/layout_date_picker_segmentation.xml)
 ``` xml
         <com.loper7.date_time_picker.DateTimePicker
             android:id="@+id/dateTimePicker"
