@@ -1,5 +1,5 @@
 ### xml中
-> app:layout 为自定义选择器布局 可参考 [自定义你的选择器](> 自定义layout规则见 [自定义你的选择器](https://github.com/loperSeven/DateTimePicker/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E4%BD%A0%E7%9A%84%E9%80%89%E6%8B%A9%E5%99%A8))
+> app:layout 为自定义选择器布局 可参考 [DateTimePicker 自定义](https://github.com/loperSeven/DateTimePicker/wiki/DateTimePicker-%E8%87%AA%E5%AE%9A%E4%B9%89)
 ``` xml
         <com.loper7.date_time_picker.DateTimePicker
             android:id="@+id/dateTimePicker"
