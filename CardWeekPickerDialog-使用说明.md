@@ -16,6 +16,13 @@ CardWeekPickerDialog.builder(context)
                 .setStartMillisecond(minDate)//通过时间戳设置开始周
                 .setEndMillisecond(maxDate)//通过时间戳设置结束周
                 .setThemeColor(Color.parseColor("#FF8000"))//设置主题颜色
+                .setFormatter {//设置数据格式化样式
+                    NumberPicker.Formatter { value: Int ->
+                        var weekData = it[value - 1].toFormatList("MM月dd日")
+                        var str = "从${weekData.first()}  开始到  ${weekData.last()}结束"
+                        str
+                    }
+                }
                 .setOnChoose("选择") {weekData,formatValue ->
                     //选择按钮回调监听
                     btnCardDialogShow.text = formatValue
