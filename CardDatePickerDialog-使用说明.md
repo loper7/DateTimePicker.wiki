@@ -29,6 +29,7 @@
                 .setThemeColor(color)
                 .showDateLabel(true)
                 .showFocusDateInfo(true)
+                .setTouchHideable(true)
                 .setLabelText("年","月","日","时","分")
                 .setOnChoose("选择"){millisecond->}
                 .setOnCancel("关闭") {}
@@ -124,4 +125,16 @@ fun setOnChoose(text: String = "确定", listener: ((Long) -> Unit)? = null)
 *setOnCancel("取消"){}
 */
 fun setOnCancel(text: String = "取消", listener: (() -> Unit)? = null)
+```
+
+* 是否可以滑动关闭弹窗
+```kotlin
+/**
+ * 是否可以滑动关闭弹窗
+ * @param touchHideable 默认为 true
+ */
+ fun setTouchHideable(touchHideable:Boolean = true):Builder{
+  this.touchHideable = touchHideable
+  return this
+ }
 ```
