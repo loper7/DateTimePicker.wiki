@@ -64,7 +64,7 @@
 ```
 
 *  设置字体大小
->设置的字体大小为选中栏的字体大小，预览字体会根据字体大小等比缩放
+>normal 为预览字体大小，select 为选中字体大小
 ``` kotlin
   dateTimePicker.setTextSize(normal = 13,select = 15)//单位为sp
 ```
