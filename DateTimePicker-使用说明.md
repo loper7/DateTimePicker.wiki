@@ -1,14 +1,17 @@
 ### xml中
 > app:layout 为自定义选择器布局 可参考 [DateTimePicker 自定义](https://github.com/loperSeven/DateTimePicker/wiki/DateTimePicker-%E8%87%AA%E5%AE%9A%E4%B9%89)
 ``` xml
-        <com.loper7.date_time_picker.DateTimePicker
-            android:id="@+id/dateTimePicker"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            app:layout="@layout/layout_date_picker_segmentation"
-            app:showLabel="true"
-            app:textSize="16sp"
-            app:themeColor="#FF8080" />
+         <com.loper7.date_time_picker.DateTimePicker
+                android:id="@+id/picker"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:dt_layout="@layout/layout_date_picker_globalization1"
+                app:dt_showLabel="true"
+                app:dt_textBold="true"
+                app:dt_selectedTextBold="true"
+                app:dt_themeColor="@color/colorPrimary"
+                app:dt_normalTextSize="14sp"
+                app:dt_selectTextSize="16sp" />
 ```
 ### 代码中
 * 设置监听
