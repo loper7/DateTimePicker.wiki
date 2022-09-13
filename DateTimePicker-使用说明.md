@@ -8,6 +8,8 @@
                 app:dt_layout="@layout/layout_date_picker_globalization1"
                 app:dt_showLabel="true"
                 app:dt_textBold="true"
+                app:dt_dividerColor="#E5E5E5"
+                app:dt_textColor="#666666"
                 app:dt_selectedTextBold="true"
                 app:dt_themeColor="@color/colorPrimary"
                 app:dt_normalTextSize="14sp"
@@ -61,6 +63,16 @@
 *  设置主题颜色
 ``` kotlin
   dateTimePicker.setThemeColor(ContextCompat.getColor(context,R.color.colorPrimary))
+```
+
+*  设置默认字体颜色
+``` kotlin
+  dateTimePicker.setTextColor(ContextCompat.getColor(context,R.color.colorGray))
+```
+
+*  设置选择器分割线颜色
+``` kotlin
+  dateTimePicker.setDividerColor(ContextCompat.getColor(context,R.color.colorDivider))
 ```
 
 *  设置字体大小
