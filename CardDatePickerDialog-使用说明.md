@@ -27,6 +27,9 @@
                 .setMinTime(minDate)
                 .setWrapSelectorWheel(false)
                 .setThemeColor(color)
+                .setAssistColor(color))
+                .setDividerColor(color)
+                .setChooseDateModel(DateTimeConfig.DATE_LUNAR)
                 .showDateLabel(true)
                 .showFocusDateInfo(true)
                 .setTouchHideable(true)
@@ -62,6 +65,18 @@ fun setBackGroundModel(model: Int)
 * 设置主题颜色
 ``` kotlin
 fun setThemeColor(@ColorInt themeColor: Int)
+```
+* 设置辅助文字颜色
+``` kotlin
+fun setAssistColor(@ColorInt assistColor: Int)
+```
+* 设置分割线颜色
+``` kotlin
+fun setDividerColor(@ColorInt dividerColor: Int)
+```
+* 设置dialog选中日期信息展示格式
+``` kotlin
+fun setChooseDateModel(model: Int)//1:DateTimeConfig.DATE_LUNAR 0:DateTimeConfig.DATE_DEFAULT
 ```
 * 设置显示值
 ``` kotlin
