@@ -27,7 +27,7 @@
                 .setMinTime(minDate)
                 .setWrapSelectorWheel(false)
                 .setThemeColor(color)
-                .setAssistColor(color))
+                .setAssistColor(color)
                 .setDividerColor(color)
                 .setChooseDateModel(DateTimeConfig.DATE_LUNAR)
                 .showDateLabel(true)
@@ -80,9 +80,11 @@ fun setChooseDateModel(model: Int)//1:DateTimeConfig.DATE_LUNAR 0:DateTimeConfig
 ```
 * 设置显示值
 ``` kotlin
+//types：DateTimeConfig.YEAR,DateTimeConfig.MONTH,DateTimeConfig.DAY,DateTimeConfig.HOUR,DateTimeConfig.MIN,DateTimeConfig.SECOND
 fun setDisplayType(vararg types: Int)
 ```
 ``` kotlin
+//types：同上
 fun setDisplayType(types: MutableList<Int>)
 ```
 * 设置默认时间
